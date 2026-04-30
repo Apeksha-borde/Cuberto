@@ -149,3 +149,18 @@ html,body{
     height: 85%;
     background-color: crimson;
 }
+#btndiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#btndiv button{
+    margin-top: 10px;
+    border-radius: 100px;
+    border: 2px solid rgb(213, 209, 209);
+    background-color: #ffff;
+    padding: 1.3vw 2.5vw;
+    font-size: 1vw;
+    font-weight: 500;
+    letter-spacing: -1.px ;
+}
